@@ -1,0 +1,378 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lancang Trans — Travel & Sewa Mobil Pekanbaru</title>
+  <meta
+    name="description"
+    content="Layanan travel door-to-door Pekanbaru (Dumai, Duri, Padang, Bukittinggi, Jambi), antar-jemput Bandara SSK II, dan sewa mobil dengan sopir atau lepas kunci."
+  />
+
+  <!-- Typography: Instrument Sans + Geist Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+  <!-- QUIET TOP NAVIGATION -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="#beranda" class="brand" aria-label="Beranda">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 17h14v-5l-2-5H7l-2 5v5z" />
+            <circle cx="7.5" cy="17.5" r="1.5" />
+            <circle cx="16.5" cy="17.5" r="1.5" />
+            <path d="M5 12h14" />
+          </svg>
+        </span>
+        <span class="brand__name" data-brand-name>Lancang Trans</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#beranda" class="is-active" data-nav-link="beranda">Beranda</a>
+        <a href="#armada" data-nav-link="armada">Armada</a>
+        <a href="#jadwal" data-nav-link="jadwal">Jadwal</a>
+        <a href="#keunggulan" data-nav-link="keunggulan">Keunggulan</a>
+        <a href="#faq" data-nav-link="faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tel:081275001234" class="nav-phone" data-brand-phone>0812-7500-1234</a>
+        <button type="button" class="btn btn--sm btn--nav" data-open-booking>Pesan</button>
+      </div>
+
+      <a href="tel:081275001234" class="mobile-top-cta" data-brand-phone>0812-7500-1234</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- FULL-BLEED SCENE HERO + RISING ESTIMATOR -->
+    <section class="hero" id="beranda">
+      <div class="hero__scene" aria-hidden="true">
+        <img
+          src="assets/hero-travel.jpg"
+          alt="Armada MPV melaju di jalan lintas Riau Pekanbaru pada pagi hari"
+          width="1440"
+          height="960"
+          fetchpriority="high"
+        />
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <h1 class="hero__title" data-reveal>
+            Travel lintas Riau, jemput di depan pintu
+          </h1>
+          <p class="hero__desc" data-reveal data-delay="1">
+            Pekanbaru ke Dumai, Duri, Padang, Bukittinggi, dan Bandara SSK II. Berangkat setiap hari dengan armada di bawah 3 tahun.
+          </p>
+          <div class="hero__actions" data-reveal data-delay="2">
+            <button type="button" class="btn btn--light" data-open-booking>Pesan sekarang</button>
+            <a href="#jadwal" class="btn btn--ghost-scene">Lihat jadwal</a>
+          </div>
+        </div>
+
+        <!-- Product Instrument Rising from Bottom Edge -->
+        <div class="booking-card" id="estimator" data-reveal data-delay="2">
+          <div class="booking-card__head">
+            <div class="booking-tabs" role="tablist" aria-label="Pilih layanan">
+              <div class="booking-tabs__indicator" id="bookingTabIndicator"></div>
+              <button type="button" class="booking-tab is-active" role="tab" aria-selected="true" data-service-tab="travel" data-tab-index="0">
+                Travel rute
+              </button>
+              <button type="button" class="booking-tab" role="tab" aria-selected="false" data-service-tab="rental" data-tab-index="1">
+                Sewa mobil
+              </button>
+              <button type="button" class="booking-tab" role="tab" aria-selected="false" data-service-tab="airport" data-tab-index="2">
+                Bandara SSK II
+              </button>
+            </div>
+            <span class="booking-route-code">PKU → DUM · DUR · PDG · BKT · JMB</span>
+          </div>
+
+          <form id="quickEstimatorForm" novalidate>
+            <div class="booking-row">
+              <div class="booking-form__grid" id="estimatorFields"></div>
+
+              <div class="booking-action">
+                <div class="booking-estimate">
+                  <span class="booking-estimate__label">Estimasi tarif</span>
+                  <span class="booking-estimate__price" id="estimatePrice">Rp 165.000</span>
+                  <span class="booking-estimate__note" id="estimateNote">Termasuk jemput alamat Pekanbaru</span>
+                </div>
+
+                <button type="submit" class="btn btn--primary">
+                  Pesan via WhatsApp
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14" />
+                    <path d="m12 5 7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FLEET SHOWCASE -->
+    <section class="section" id="armada">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__main">
+            <span class="eyebrow" data-reveal>Armada</span>
+            <h2 class="section-title" data-reveal data-delay="1">
+              Pilih mobil sesuai rute Anda
+            </h2>
+          </div>
+          <p class="section-subtitle" data-reveal data-delay="2">
+            Diservis berkala di bengkel resmi, kabin bebas bau rokok, siap untuk perjalanan dinas maupun keluarga.
+          </p>
+        </div>
+
+        <div class="fleet-controls" data-reveal>
+          <div class="filter-pills" role="tablist" aria-label="Filter kategori armada" id="fleetFilterPills">
+            <button type="button" class="filter-pill is-active" data-filter="all">Semua unit</button>
+            <button type="button" class="filter-pill" data-filter="mpv">MPV keluarga</button>
+            <button type="button" class="filter-pill" data-filter="suv">Executive SUV</button>
+            <button type="button" class="filter-pill" data-filter="group">Hiace & grup</button>
+          </div>
+
+          <div class="price-mode" role="group" aria-label="Mode harga sewa">
+            <button type="button" class="price-mode__btn is-active" data-price-mode="driver">
+              Dengan sopir
+            </button>
+            <button type="button" class="price-mode__btn" data-price-mode="self">
+              Lepas kunci
+            </button>
+          </div>
+        </div>
+
+        <div class="fleet-grid" id="fleetGrid"></div>
+      </div>
+    </section>
+
+    <!-- DEPARTURE SCHEDULE TABLE -->
+    <section class="section section--bordered" id="jadwal">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__main">
+            <span class="eyebrow" data-reveal>Jadwal keberangkatan</span>
+            <h2 class="section-title" data-reveal data-delay="1">
+              Papan rute travel antar-kota
+            </h2>
+          </div>
+          <p class="section-subtitle" data-reveal data-delay="2">
+            Berangkat setiap hari dengan jemput alamat di Pekanbaru.
+          </p>
+        </div>
+
+        <div class="schedule-board" data-reveal>
+          <div class="schedule-board__head" aria-hidden="true">
+            <span>Rute & jalur</span>
+            <span>Jam berangkat</span>
+            <span>Armada utama</span>
+            <span>Tarif / kursi</span>
+            <span>Aksi</span>
+          </div>
+          <div id="scheduleRows"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KEUNGGULAN -->
+    <section class="section section--bordered" id="keunggulan">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__main">
+            <span class="eyebrow" data-reveal>Keunggulan</span>
+            <h2 class="section-title" data-reveal data-delay="1">
+              Tiba dengan segar, bukan lelah
+            </h2>
+          </div>
+        </div>
+
+        <div class="perks">
+          <article class="perk" data-reveal>
+            <span class="perk__num">01</span>
+            <h3>Sopir berpengalaman</h3>
+            <p>Hafal jalur Tol Permai dan Kelok 9. Berkendara tenang, kabin bebas rokok.</p>
+          </article>
+          <article class="perk" data-reveal data-delay="1">
+            <span class="perk__num">02</span>
+            <h3>Jemput tepat waktu</h3>
+            <p>Layanan door-to-door di Pekanbaru dan pemantauan jadwal pesawat SSK II.</p>
+          </article>
+          <article class="perk" data-reveal data-delay="2">
+            <span class="perk__num">03</span>
+            <h3>Tarif jelas di awal</h3>
+            <p>Harga disepakati sebelum berangkat tanpa biaya tambahan di perjalanan.</p>
+          </article>
+          <article class="perk" data-reveal data-delay="3">
+            <span class="perk__num">04</span>
+            <h3>Unit bersih dan muda</h3>
+            <p>Usia kendaraan di bawah 3 tahun dan dibersihkan setiap selesai perjalanan.</p>
+          </article>
+        </div>
+
+        <ol class="flow" data-reveal>
+          <li><span>01</span>Pilih rute atau mobil</li>
+          <li><span>02</span>Konfirmasi via WhatsApp</li>
+          <li><span>03</span>Dijemput di alamat Anda</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- TESTIMONI -->
+    <section class="section section--bordered" id="testimoni">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__main">
+            <span class="eyebrow" data-reveal>Ulasan penumpang</span>
+            <h2 class="section-title" data-reveal data-delay="1">
+              Cerita dari perjalanan sebelumnya
+            </h2>
+          </div>
+        </div>
+        <div class="testimonial-grid" id="testimonialGrid"></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--bordered" id="faq">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <span class="eyebrow" data-reveal>FAQ</span>
+          <h2 class="section-title" data-reveal data-delay="1">
+            Pertanyaan umum
+          </h2>
+          <div class="faq-cta" data-reveal data-delay="2">
+            <p>Siap berangkat hari ini? Admin membalas dalam hitungan menit.</p>
+            <button type="button" class="btn btn--primary" data-open-booking>
+              Pesan via WhatsApp
+            </button>
+          </div>
+        </div>
+        <div class="faq-list" id="faqList" data-reveal></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__row">
+        <a href="#beranda" class="brand">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14v-5l-2-5H7l-2 5v5z"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/><path d="M5 12h14"/></svg>
+          </span>
+          <span class="brand__name" data-brand-name>Lancang Trans</span>
+        </a>
+        <div class="footer__contact">
+          <span data-brand-address>Jl. Soekarno-Hatta No. 88, Pekanbaru</span>
+          <a class="mono" href="tel:081275001234" data-brand-phone>0812-7500-1234</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="currentYear">2026</span> <span data-brand-legal>PT Lancang Trans Nusantara</span></span>
+        <span class="mono" data-brand-email>reservasi@lancangtrans.co.id</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE BOTTOM NAVIGATION -->
+  <nav class="mobile-bottom-nav" aria-label="Navigasi mobile">
+    <a href="#beranda" class="is-active" data-nav-link="beranda">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+        <polyline points="9 22 9 12 15 12 15 22" />
+      </svg>
+      <span>Beranda</span>
+    </a>
+
+    <a href="#armada" data-nav-link="armada">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 17h14v-5l-2-5H7l-2 5v5z" />
+        <circle cx="7.5" cy="17.5" r="1.5" />
+        <circle cx="16.5" cy="17.5" r="1.5" />
+      </svg>
+      <span>Armada</span>
+    </a>
+
+    <a href="#jadwal" data-nav-link="jadwal">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10" />
+        <polyline points="12 6 12 12 16 14" />
+      </svg>
+      <span>Jadwal</span>
+    </a>
+
+    <a href="#faq" data-nav-link="faq">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10" />
+        <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
+        <line x1="12" y1="17" x2="12.01" y2="17" />
+      </svg>
+      <span>FAQ</span>
+    </a>
+
+    <button type="button" class="mobile-bottom-nav__cta" data-open-booking>Pesan</button>
+  </nav>
+
+  <!-- BOOKING CONFIRMATION MODAL -->
+  <div class="modal" id="bookingModal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog">
+      <div class="modal__head">
+        <div class="modal__title-wrap">
+          <span class="eyebrow">Konfirmasi pemesanan</span>
+          <h3 id="modalTitle" class="modal__title">Lengkapi data penjemputan</h3>
+        </div>
+        <button type="button" class="modal__close" data-close-modal aria-label="Tutup modal">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="modal__summary" id="modalSummary">
+        <div>Layanan: <strong>Pemesanan umum</strong></div>
+      </div>
+
+      <form id="modalBookingForm" class="booking-form__grid">
+        <div class="field field--full">
+          <label for="custName">Nama lengkap</label>
+          <input type="text" id="custName" name="custName" placeholder="Budi Santoso" required />
+        </div>
+        <div class="field">
+          <label for="custDate">Tanggal berangkat</label>
+          <input type="date" id="custDate" name="custDate" required />
+        </div>
+        <div class="field">
+          <label for="custPickup">Area jemput</label>
+          <input type="text" id="custPickup" name="custPickup" placeholder="Panam, Sudirman, atau SSK II" required />
+        </div>
+        <div class="field field--full">
+          <label for="custNote">Catatan tambahan (opsional)</label>
+          <input type="text" id="custNote" name="custNote" placeholder="Jam jemput, nomor pesawat, atau jumlah koper" />
+        </div>
+        <div class="field field--full modal__submit">
+          <button type="submit" class="btn btn--primary btn--full">Lanjutkan ke WhatsApp</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
